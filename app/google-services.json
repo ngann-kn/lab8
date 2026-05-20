@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "78077143821",
+    "project_id": "midterm-dfbdd",
+    "storage_bucket": "midterm-dfbdd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78077143821:android:a296e93de94b8321ecde44",
+        "android_client_info": {
+          "package_name": "com.example.midterm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwbBbnMQEBJ8vWpQIjY9NLsRQuTtBMFRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
